@@ -1,6 +1,16 @@
 {
   "owner": "aws-actions",
   "repo": "amazon-ecs-render-task-definition",
-  "version": "",
-  "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition"
+  "version": "v1.9.2",
+  "commit_sha": "312c0ac6c469114106a46ec75c89d84f232c0ddc",
+  "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/aws-actions/amazon-ecs-render-task-definition/v1.9.2/sha256-4498212c02ca5c8d5496a223cf05a333d1beb25a4976f78fbf748e3021ac86e3.tar.gz",
+    "sha256": "4498212c02ca5c8d5496a223cf05a333d1beb25a4976f78fbf748e3021ac86e3",
+    "size_bytes": 549331
+  }
 }
